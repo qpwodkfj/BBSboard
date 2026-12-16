@@ -12,7 +12,7 @@ const SESSION_COOKIE = "session";
 const SESSION_DAYS = 7;
 const BCRYPT_COST = 12;
 
-// ---------- 비밀번호 (bcrypt: 솟트 포함 단방향 해시) ----------
+// ---------- 비밀번호 (bcrypt: 솔트 포함 단방향 해시) ----------
 
 export function hashPassword(plain: string) {
   return bcrypt.hash(plain, BCRYPT_COST);
