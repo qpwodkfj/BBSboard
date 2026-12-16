@@ -1,0 +1,52 @@
+{
+  "name": "gtec-board",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "db:studio": "node --env-file=.env.local ./node_modules/drizzle-kit/bin.cjs studio"
+  },
+  "dependencies": {
+    "@radix-ui/react-alert-dialog": "1.2.4",
+    "@radix-ui/react-slot": "1.5.3",
+    "@tiptap/extension-color": "3.35.2",
+    "@tiptap/extension-highlight": "3.35.2",
+    "@tiptap/extension-image": "3.35.2",
+    "@tiptap/extension-placeholder": "3.35.2",
+    "@tiptap/extension-table": "3.35.2",
+    "@tiptap/extension-text-align": "3.35.2",
+    "@tiptap/extension-text-style": "3.35.2",
+    "@tiptap/pm": "3.35.2",
+    "@tiptap/react": "3.35.2",
+    "@tiptap/starter-kit": "3.35.2",
+    "bcryptjs": "3.0.3",
+    "class-variance-authority": "0.7.1",
+    "clsx": "2.1.1",
+    "drizzle-orm": "0.45.4",
+    "lucide-react": "1.92.0",
+    "next": "16.5.2",
+    "postgres": "4.3.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "sanitize-html": "2.18.2",
+    "server-only": "0.0.1",
+    "tailwind-merge": "3.7.3",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "4.3.5",
+    "@types/bcryptjs": "2.4.6",
+    "@types/node": "26.6.12",
+    "@types/react": "19.3.4",
+    "@types/react-dom": "19.3.0",
+    "@types/sanitize-html": "2.16.2",
+    "drizzle-kit": "0.31.11",
+    "tailwindcss": "4.3.5",
+    "typescript": "5.9.3"
+  },
+  "engines": {
+    "node": ">=20.9"
+  }
+}
